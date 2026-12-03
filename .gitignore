@@ -1,0 +1,18 @@
+# Eclipse workspace
+.metadata/
+
+# Spring Boot build files
+**/target/
+
+# Eclipse project settings
+**/.settings/
+**/.classpath
+**/.project
+
+# IntelliJ
+.idea/
+*.iml
+
+# Sensitive files
+.env
+**/application-local.properties
